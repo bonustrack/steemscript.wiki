@@ -1,3 +1,5 @@
+#### Enable an app  
+
 Application are created by updating an account "json_metadata". It simply require to set the param "type" with "app" value to enable an app. The data being stored on Steem blockchain, it become publicly accessible, this data can be used by anyone to create an app store or app directory.
 
 **Params**
@@ -25,6 +27,6 @@ Application are created by updating an account "json_metadata". It simply requir
 }
 ```
 
-**Apps listing**  
+#### Apps listing  
 
 The complete list of apps will also be available on the Steem blockchain. The account @steemconnect will act as application attestor by adding in his following all Steem accounts having a "json_metadata" with the field "type" as "app".
