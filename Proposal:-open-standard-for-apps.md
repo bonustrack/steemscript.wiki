@@ -25,5 +25,6 @@ Application are created by updating an account "json_metadata". It simply requir
 }
 ```
 
-**Listing apps**  
+**Apps listing**  
+
 The complete list of apps will also be available on the Steem blockchain. The account @steemconnect will act as application attestor by adding in his following all Steem accounts having a "json_metadata" with the field "type" as "app".
