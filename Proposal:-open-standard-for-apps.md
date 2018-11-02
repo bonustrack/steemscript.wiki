@@ -4,7 +4,7 @@ Application are created by updating an account "json_metadata" profile. It simpl
 
 **Params**
 - **type** `app|user` (optional): Define the type of Steem account. It must be set to "app" to enable an application.
-- **category** `string` (optional): Set the application category from a [predefined list of possible categories](#TBD).
+- **category** `string` (optional): Set the application category from a predefined list of possible categories.
 - **redirect_uris** `array` (optional): Redirection URIs are used by servers broadcasting transactions like SteemConnect posting API to enable OAuth 2 based auth.
 - **is_public** `true|false` (optional): Set to "true" to get the application visible on app stores or app directories.
 - **asset** `string` (optional): Define a SMT NAI linked to the application, the value must be a valid NAI or empty.
