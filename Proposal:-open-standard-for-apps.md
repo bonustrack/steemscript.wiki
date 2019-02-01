@@ -4,7 +4,6 @@ Application are created by updating an account "json_metadata" profile. It simpl
 
 **Params**
 - **type** `app|user` (optional): Define the type of Steem account. It must be set to "app" to enable an application.
-- **category** `string` (optional): Set the application category from a predefined list of possible categories.
 - **redirect_uris** `array` (optional): Redirection URIs are used by servers broadcasting transactions like SteemConnect posting API to enable OAuth 2 based auth.
 - **is_public** `true|false` (optional): Set to "true" to get the application visible on app stores or app directories.
 
@@ -13,7 +12,6 @@ Application are created by updating an account "json_metadata" profile. It simpl
 {
   type: 'app',
   name: 'Smart Steem',
-  category: 'finance',
   about: 'Smartsteem is an investment- and promotion-service for the Steem blockchain, launched in 2017.',
   website: 'https://smartsteem.com',
   profile_image: 'https://cdn.steemitimages.com/DQmSRX6B3M3EDSckeSxtbKNJA72qEf2ANTEJYj2MFxumzmx/logo_smartsteem.png',
