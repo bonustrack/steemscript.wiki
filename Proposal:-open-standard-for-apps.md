@@ -7,7 +7,6 @@ Application are created by updating an account "json_metadata" profile. It simpl
 - **category** `string` (optional): Set the application category from a predefined list of possible categories.
 - **redirect_uris** `array` (optional): Redirection URIs are used by servers broadcasting transactions like SteemConnect posting API to enable OAuth 2 based auth.
 - **is_public** `true|false` (optional): Set to "true" to get the application visible on app stores or app directories.
-- **asset** `string` (optional): Define a SMT NAI linked to the application, the value must be a valid NAI or empty.
 
 **Example**
 ```js
@@ -24,7 +23,6 @@ Application are created by updating an account "json_metadata" profile. It simpl
     "http://localhost:8080/steemconnect/success",
     "http://localhost:8080/steemconnect/authorize"
   ],
-  asset: '@@314159265',
   is_public: true
 }
 ```
