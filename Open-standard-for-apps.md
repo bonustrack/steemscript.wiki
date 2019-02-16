@@ -3,9 +3,11 @@
 Application are created by updating an account "json_metadata" profile. It simply require to set the param "type" with "app" value to enable an app. The data being stored on Steem blockchain, it become publicly accessible, this data can be used by anyone to create an app store or app directory.
 
 **Params**
-- **type** `app|user` (optional): Define the type of Steem account. It must be set to "app" to enable an application.
+- **type** `app|user`: Define the type of Steem account. It must be set to "app" to enable an application.
 - **redirect_uris** `array` (optional): Redirection URIs are used by servers broadcasting transactions like SteemConnect posting API to enable OAuth 2 based auth.
-- **is_public** `true|false` (optional): Set to "true" to get the application visible on app stores or app directories.
+- **is_public** `true|false` (optional): Set to "false" to hide the application on app stores or app directories.
+- **secret** `string` (optional): Hash sha256 of the application secret.
+- **creator** `string` (optional): Steem username of the application creator.
 
 **Example**
 ```js
